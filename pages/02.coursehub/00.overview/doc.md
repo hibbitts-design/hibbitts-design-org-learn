@@ -12,7 +12,7 @@ sitemap:
 # Open Course Hub
 
 > [!NOTE]
-> **Grav Helios Course Hub is the successor to this project.** Built on the Grav Premium Helios theme, it unifies single and multi-course support into one installation with a significantly more refined visual experience, with automatic single or multi-course setup, context-aware search, and visual course cards. [Grav Helios Course Hub on GitHub](https://github.com/hibbitts-design/grav-skeleton-helios-course-hub).
+> **Grav Open Course Space is the open-source successor to this project.** Built on Grav CMS 2, it supports one course or many in a single installation, and your existing courses move across. [Grav Open Course Space on GitHub](https://github.com/hibbitts-design/grav-skeleton-open-course-space). For a Grav Premium Helios step up, see [Grav Helios Course Hub](https://github.com/hibbitts-design/grav-skeleton-helios-course-hub).
 
 [Grav Open Course Hub](https://github.com/hibbitts-design/grav-skeleton-course-hub) with [Git Sync](https://github.com/trilbymedia/grav-plugin-git-sync) is designed to give organizations or individual tech-savvy instructors an open, collaborative and flexible platform that they can partner with their current learning platform (e.g. Canvas, Moodle, Microsoft Teams, etc.). With this approach, content presentation is handled by the Grav CMS (where faculty and students can have full control) while assessment still occurs within the institutional platform.
 
