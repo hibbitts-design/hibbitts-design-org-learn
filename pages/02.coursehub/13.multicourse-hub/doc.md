@@ -13,7 +13,7 @@ sitemap:
 # MultiCourse Hub
 
 > [!NOTE]
-> **Grav Open Course Space is the successor to this project.** Built on Grav CMS 2 (a preview release), it supports one course or many in a single installation, and your existing courses move across. [Grav Open Course Space on GitHub](https://github.com/hibbitts-design/grav-skeleton-open-course-space). For the Grav Premium Helios option, with Helios's built-in components, see [Grav Helios Course Hub](https://github.com/hibbitts-design/grav-skeleton-helios-course-hub).
+> **Grav Open Course Space is the successor to this project.** Built on Grav CMS 2, it supports one course or many in a single installation, and your existing courses move across. [Grav Open Course Space on GitHub](https://github.com/hibbitts-design/grav-skeleton-open-course-space). For the Grav Premium Helios option, with Helios's built-in components, see [Grav Helios Course Hub](https://github.com/hibbitts-design/grav-skeleton-helios-course-hub).
 
 With the v2.7 release of the Grav Open Course Hub skeleton package [MultiCourse Hubs](https://demo.hibbittsdesign.org/grav-skeleton-open-matter-multi-course-hub-site/) are now supported.
 
